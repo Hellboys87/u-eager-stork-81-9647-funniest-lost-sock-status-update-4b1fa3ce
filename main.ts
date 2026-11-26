@@ -6,7 +6,7 @@ import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 const ENTRY_LINE =
-  "Status update: I'm in the dog's toy basket now. He shakes me every morning, but honestly, at least someone chose me.";
+  "Status update: I'm in the dog's toy basket. He shakes me, buries me, guards me. My old partner never fought for me.";
 
 const MAX_LENGTH = 120;
 
